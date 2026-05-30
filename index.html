@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | College Student</title>
+    <!-- Google Fonts for retro/Minecraft typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- tsParticles bundle from CDN for the interactive background -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    
+    <!-- Matter.js for Antigravity Physics Engine -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+</head>
+<body>
+    <!-- Container for the interactive particles -->
+    <div id="tsparticles"></div>
+    
+    <!-- We will use a wrapper that receives mouse events for Matter.js -->
+    <div class="glass-container">
+        <!-- Navigation Bar -->
+        <nav class="glass-nav">
+            <h2>Portfolio.</h2>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <!-- Hero Section -->
+            <section id="about" class="section-container">
+                <div class="glass-card hero">
+                    <div class="profile-photo-container">
+                        <div class="profile-photo-wrapper">
+                            <!-- The image is expected to be named avatar.jpg in this folder -->
+                            <img src="avatar.jpg" alt="Vandan Subhash Narkhede" class="profile-photo" onerror="this.src='https://api.dicebear.com/9.x/micah/svg?seed=Vandan&backgroundColor=FF6F61'">
+                        </div>
+                    </div>
+                    <h1>Hi, I'm <span class="highlight">Vandan Subhash Narkhede</span></h1>
+                    <p class="subtitle">Electronics & Telecom Student | AI & Data Science | MERN Intern</p>
+                    <p>I am an Electronics and Telecommunication Engineering student at Dr. D. Y. Patil Institute of Technology, Pimpri, with a deep-seated passion for Artificial Intelligence and Data Science. My technical journey is defined by a "Hardware-to-Software" philosophy: I began by building physical tracking systems using Arduino and have since evolved into a MERN Stack Developer Intern at GeeksforGeeks. I specialize in bridging the gap between embedded logic and immersive web experiences, with a recent focus on Computer Vision and gesture-based interaction.</p>
+                    <div class="cta-buttons">
+                        <a href="#projects" class="glass-btn primary">View My Work</a>
+                        <a href="mailto:alex@example.com" class="glass-btn">Contact Me</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section-container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="glass-card skill-card">
+                        <h3>Languages</h3>
+                        <ul>
+                            <li>C & C++</li>
+                            <li>Python</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>HTML5 & CSS3</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card skill-card">
+                        <h3>Frameworks & Web</h3>
+                        <ul>
+                            <li>React.js</li>
+                            <li>Node.js & Express</li>
+                            <li>MongoDB & PostgreSQL</li>
+                            <li>Django</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card skill-card">
+                        <h3>Tools & Hardware</h3>
+                        <ul>
+                            <li>Git & GitHub</li>
+                            <li>Arduino & IoT</li>
+                            <li>OpenCV & MediaPipe</li>
+                            <li>Docker</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Timeline -->
+            <section id="projects" class="section-container">
+                <h2 class="section-title">Projects Timeline</h2>
+                <div class="timeline">
+                    <!-- Project 1 -->
+
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-date">Created: May 2026</div>
+                        <div class="timeline-content">
+                            <h3>Mess Management Application</h3>
+                            <p>Developed a comprehensive full-stack web application to streamline hostel mess operations, including student meal tracking, inventory management, and automated reporting.</p>
+                            <div class="tags">
+                                <span class="tag">Full-Stack</span>
+                                <span class="tag">Web Dev</span>
+                                <span class="tag">Database</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-date">Created: April 2026</div>
+                        <div class="timeline-content">
+                            <h3>Gesture-Controlled Volume Interface</h3>
+                            <p>Developed an innovative human-computer interaction (HCI) project using MediaPipe and OpenCV to control system audio through hand gestures, moving away from traditional peripherals.</p>
+                            <div class="tags">
+                                <span class="tag">OpenCV</span>
+                                <span class="tag">MediaPipe</span>
+                                <span class="tag">Python</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-date">Created: March 2026</div>
+                        <div class="timeline-content">
+                            <h3>Real-time Face Detection System</h3>
+                            <p>Engineered a computer vision project that identifies and tracks facial features in real-time, marking my first major step into the integration of AI with live data streams.</p>
+                            <div class="tags">
+                                <span class="tag">Computer Vision</span>
+                                <span class="tag">AI</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-date">Created: February 2026</div>
+                        <div class="timeline-content">
+                            <h3>Jargon Buster</h3>
+                            <p>Successfully launched a web-based platform designed to simplify technical terminology, focusing on clean UI and seamless deployment via Netlify.</p>
+                            <div class="tags">
+                                <span class="tag">Web Dev</span>
+                                <span class="tag">Netlify</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Achievements Timeline -->
+            <section id="achievements" class="section-container">
+                <h2 class="section-title">Achievements Timeline</h2>
+                <div class="timeline">
+                    <!-- Achievement 1 -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-date">Awarded: Semester 1</div>
+                        <div class="timeline-content">
+                            <h3>Academic Excellence</h3>
+                            <p>Achieved an outstanding SGPA of 9.41 in the first semester.</p>
+                        </div>
+                    </div>
+                    <!-- Achievement 2 -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-date">Awarded: Course Completion</div>
+                        <div class="timeline-content">
+                            <h3>Quadcopter Certification</h3>
+                            <p>Successfully completed a comprehensive course on Quadcopter design, assembly, and flight mechanics.</p>
+                        </div>
+                    </div>
+                    <!-- Achievement 3 -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-date">Coming Soon</div>
+                        <div class="timeline-content">
+                            <h3>Yet to achieve something</h3>
+                            <p>Currently working towards my next big milestone.</p>
+                        </div>
+                    </div>
+                    <!-- Achievement 4 -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-date">Coming Soon</div>
+                        <div class="timeline-content">
+                            <h3>Yet to achieve something</h3>
+                            <p>Currently working towards my next big milestone.</p>
+                        </div>
+                    </div>
+                    <!-- Achievement 5 -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-date">Coming Soon</div>
+                        <div class="timeline-content">
+                            <h3>Yet to achieve something</h3>
+                            <p>Currently working towards my next big milestone.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
